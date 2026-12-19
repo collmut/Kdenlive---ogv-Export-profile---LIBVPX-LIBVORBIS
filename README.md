@@ -1,4 +1,4 @@
-Export profile that allows exporting ogv videos in Kdenlive Video editor <br>
+Kdenlive Video Editor Export profile (OGV-LIBVPX/LIBVORBIS) <br>
 Container : ogv <br>
 Video codec : libvpx <br>
 Audio codec : libvorbis <br>
